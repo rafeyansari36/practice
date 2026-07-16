@@ -1,0 +1,57 @@
+:root {
+  --bg: #fafaf9;
+  --raised: #ffffff;
+  --sunken: #f4f5f4;
+  --line: #e2e5e2;
+  --line-soft: #eef0ee;
+  --ink: #14181c;
+  --ink-2: #454e55;
+  --ink-3: #6f7880;
+  --accent: #216b5e;
+  --accent-strong: #1a5449;
+  --accent-bg: #e4f0ed;
+  --danger: #a31b1b;
+  --danger-bg: #fbebeb;
+  --danger-line: #f0cfcf;
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1316;
+    --raised: #161d21;
+    --sunken: #1b242a;
+    --line: #2a353b;
+    --line-soft: #212b31;
+    --ink: #e8edeb;
+    --ink-2: #a9b4b8;
+    --ink-3: #79868c;
+    --accent: #5fbba5;
+    --accent-strong: #74cbb6;
+    --accent-bg: #16302b;
+    --danger: #e07a7a;
+    --danger-bg: #2e1717;
+    --danger-line: #4a2626;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Dark mode: accent buttons need dark text, not white */
+@media (prefers-color-scheme: dark) {
+  .primary {
+    color: #0e1316;
+  }
+}
